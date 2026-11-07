@@ -2,12 +2,14 @@
 
 Static HTML/CSS portfolio for GitHub Pages. No build step is required.
 
-- `index.html`: About/home; `about.html` preserves the previous About URL.
+- `index.html`: About/home page.
 - `projects.html`: project index; each project has its own HTML page.
 - `contact.html` and `contact.js`: contact links and email-copy behavior.
 - `style.css`: shared typography, layout, and light/dark theme colors.
 - `theme.js`: theme toggle and saved preference.
 - `external/`: images, research posters, and the currently linked resume.
-- `content/`: retained markdown source notes. Live page text is embedded in HTML; these notes are not loaded automatically.
+- `content/`: Markdown source for the About, Contact, and project descriptions. `content-loader.js` fetches these files in the browser and renders their paragraphs and inline links on the corresponding pages.
 
 Resume revision drafts are in `output/` and local tooling in `tmp/`; both are ignored by Git and should not be deployed. The public resume at `external/Ethan_Labbe_Resume.pdf` is the revised one-page version. The prior version is backed up locally under ignored `output/pdf/Ethan_Labbe_Resume_Original_Private.pdf`; do not deploy that backup.
+
+

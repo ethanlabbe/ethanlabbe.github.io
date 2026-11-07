@@ -39,9 +39,11 @@ nav [aria-current='page'] { color: var(--ink); text-decoration: underline; text-
 h1, h2, p { margin-top: 0; }
 h1 { font-family: var(--pixel); font-weight: 400; letter-spacing: 0; }
 h2, h3, h4, h5, h6 { font-family: var(--pixel-text); font-weight: 400; }
-h1 { font-size: clamp(48px, 8vw, 72px); line-height: 1.1; margin-bottom: 18px; }
+h1 { font-size: clamp(48px, 8vw, 72px); line-height: 1.1; margin-bottom: 2px; }
 h2 { font-size: 30px; line-height: 1.2; margin-bottom: 16px; }
-.intro-role { font-family: var(--pixel-text); font-size: 18px; color: var(--muted); margin-bottom: 18px; }
+.intro-role { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; font-family: var(--pixel-text); font-size: 15px; margin-bottom: 18px; }
+.intro-title, .intro-location { color: var(--ink); font-size: inherit; }
+.intro-location { border-left: 3px solid var(--muted); padding-left: 20px; }
 .project-list { list-style: none; padding: 0; margin: 24px 0 0; }
 .project-link { display: inline-block; padding: 12px 0; }
 .project-link:hover { text-decoration: none; }
@@ -52,7 +54,7 @@ h2 { font-size: 30px; line-height: 1.2; margin-bottom: 16px; }
 .project-heading > div { display: flex; flex-direction: column; }
 .project-heading h1 { font-family: var(--pixel-text); font-size: clamp(38px, 6vw, 55px); max-width: 740px; }
 .eyebrow { font-family: var(--pixel-text); color: var(--muted); font-size: 14px; order: 1; margin-bottom: 24px; }
-.project-body, .markdown-content { max-width: 690px; color: var(--muted); }
+.project-body, .markdown-content { color: var(--muted); }
 .project-body p, .markdown-content p { margin-bottom: 18px; }
 .project-body a, .markdown-content a, .text-link { text-decoration: underline; }
 .text-link[href="contact.html"] { font-size: 18px; }
