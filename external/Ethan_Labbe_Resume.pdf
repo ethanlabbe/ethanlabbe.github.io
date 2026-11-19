@@ -1,98 +1,824 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R ]
+/Contents 7 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 8 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (mailto:ethanlabbe1@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 49 699.2 148.675 710 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072ethanlabbe1\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 49 699.2 148.675 710 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ethanlabbe.github.io/)
->> /Border [ 0 0 0 ] /Rect [ 156.019 699.2 189.031 710 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057ethanlabbe\056github\056io\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 156.019 699.2 189.031 710 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/ethan-labbe/)
->> /Border [ 0 0 0 ] /Rect [ 196.375 699.2 230.395 710 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057ethan\055labbe\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 196.375 699.2 230.395 710 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 612 792 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Length 7721
 >>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 49 729 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 24 Tf
+27 TL
+(Ethan Labbe) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 713 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Robotics engineer \174 Canada) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 697 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13 TL
+/F1 9 Tf
+0.266667 0.266667 0.266667 rg
+(ethanlabbe1\100gmail\056com) Tj
+( \174 ) Tj
+(Portfolio) Tj
+( \174 ) Tj
+(LinkedIn) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 673 cm
+q
+0.188235 0.188235 0.188235 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 12 Tf
+15 TL
+(EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43 655 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(Controls Engineer Intern \174 Tesla) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Jan 2025 \055 Aug 2025) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 628 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Developed an automated vision\055inspection station using 2D line\055scan images and 3D profilometer point clouds to) Tj
+T*
+8 0 Td
+(validate component geometry\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 612.5 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Calibrated\054 tested\054 and validated vision systems to assess component features and identify dimensional faults\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 597 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Programmed PLC motion control for industrial robots\054 servo motors\054 conveyors\054 and a dial table\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 568 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Integrated PLC and industrial\055PC vision systems over TCP\057IP\073 configured Siemens TIA Portal HMIs\054 safety\055rated) Tj
+T*
+8 0 Td
+(I\057O\054 and fail\055safe PLC logic\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43 553 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(Controls Engineer Intern \174 General Fusion) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Jan 2024 \055 Aug 2024) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 539.5 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Designed and deployed a Python data\055acquisition system for fusion diagnostics\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 524 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Developed Python instrument drivers to control oscilloscopes\054 digitizers\054 and cameras\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 495 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Integrated LabVIEW interfaces\054 DAQ devices\054 and TwinCAT Structured Text PLC code over TCP\057IP\073 maintained) Tj
+T*
+8 0 Td
+(modular code with Git\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43 480 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(Controls Systems Integrator \174 Cybertech Automation) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(May 2023 \055 Sep 2023) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 466.5 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Led the design\054 installation\054 and documentation of a three\055phase motor\055control\055center power\055monitoring system\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 451 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Designed a control subpanel to capture and communicate energy data over Modbus TCP\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 435.5 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Configured\054 tested\054 and deployed custom SCADA\057HMI interfaces\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 49 411.5 cm
+q
+0.188235 0.188235 0.188235 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 12 Tf
+15 TL
+(PROJECTS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43 393.5 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(ROS 2 Edge Computing for Robotic Inspection) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Jun 2026 \055 Present) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 366.5 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Developing a Raspberry Pi 4 inspection pipeline that offloads workloads when anomalies or resource limits are) Tj
+T*
+8 0 Td
+(detected\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 351 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 3.5 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Building a Gazebo hardware\055in\055the\055loop environment to evaluate inspection performance with camera hardware\056) Tj
+T*
+8 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 43 336 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(Handheld Stereo Vision Depth Mapping) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Sep 2025 \055 Apr 2026) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 309 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Designed and built a handheld system combining a Raspberry Pi 5\054 AI cameras\054 a touchscreen\054 and an external) Tj
+T*
+8 0 Td
+(viewer\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 280 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Developed a Python\057OpenCV pipeline for camera acquisition\054 stereo calibration\054 depth mapping\054 and wireless) Tj
+T*
+8 0 Td
+(image transfer\073 depth RMSE\072 2\05624 mm\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43 265 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(Inertial Fusion Fuel Target Research) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Sep 2023 \055 Dec 2023) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 238 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Prepared laser\055scattering experiments at the University of Alberta Laser Laboratory to evaluate inertial\055fusion fuel) Tj
+T*
+8 0 Td
+(targets\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 209 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 10 17 Tm
+/F1 10 Tf
+13.5 TL
+-8 0 Td
+(\055 Captured and analyzed camera\055based measurements to support fuel\055target characterization and) Tj
+T*
+8 0 Td
+(manufacturing\055cost reduction\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 185 cm
+q
+0.188235 0.188235 0.188235 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 12 Tf
+15 TL
+(TECHNICAL SKILLS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 166.5 cm
+q
+BT
+1 0 0 1 0 3.5 Tm
+13.5 TL
+/F2 10 Tf
+0 0 0 rg
+(Programming\072) Tj
+/F1 10 Tf
+( Python\054 C\057C\053\053\054 MATLAB\054 Structured Text\054 Ladder Logic\073 Linux\054 Docker\054 Git\057GitHub\054 CI\057CD\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 136.5 cm
+q
+BT
+1 0 0 1 0 17 Tm
+13.5 TL
+/F2 10 Tf
+0 0 0 rg
+(Vision and robotics\072) Tj
+/F1 10 Tf
+( ROS 2\054 Gazebo\054 OpenCV\054 HALCON\054 camera calibration\054 line\055scan and area\055scan imaging\054) Tj
+T*
+(3D point\055cloud processing\054 sensor fusion\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 106.5 cm
+q
+BT
+1 0 0 1 0 17 Tm
+13.5 TL
+/F2 10 Tf
+0 0 0 rg
+(Controls and hardware\072) Tj
+/F1 10 Tf
+( Siemens TIA Portal\054 TwinCAT\054 PLCs\054 HMI\057SCADA\054 safety I\057O\054 TCP\057IP\054 Modbus TCP\054) Tj
+T*
+(DAQ\054 KiCad\054 AutoCAD\054 circuit design\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49 82.5 cm
+q
+0.188235 0.188235 0.188235 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 12 Tf
+15 TL
+(EDUCATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43 64.5 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 10 Tf
+13 TL
+(BSc\054 Electrical Engineering \050Co\055op\051 \174 University of Alberta) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 385 1 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Class of 2026) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 49 52.5 cm
+q
+0.266667 0.266667 0.266667 rg
+BT
+1 0 0 1 0 3 Tm
+/F1 9 Tf
+12 TL
+(Cumulative GPA\072 3\0568\0574\0560) Tj
+T*
+ET
+Q
+Q
+
+endstream
 endobj
 8 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/F1 9 0 R
+/F2 10 0 R
 >>
 endobj
 9 0 obj
 <<
-/Author (Ethan Labbe) /CreationDate (D:20261030144331-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261030144331-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Ethan Labbe - Robotics Engineering Resume) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Count 1 /Kids [ 7 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2469
+/Author (Ethan Labbe)
+/CreationDate (D\07220261030144331\05506\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261030144331\05506\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Ethan Labbe \055 Robotics Engineering Resume)
+/Trapped /False
 >>
-stream
-Gau`U97,DO(>\.Tgnd(Y/aI,_fo/7sZ!'.gCc9a22\69eR#hFYJ9$mX5CO)-;R0l';/=2cJ!MLN"Rb<?Hd>.7FFp-nH]:ptG9OACDH"/7iI]dsiuWnQ)M`81I+,7dm%)U>k8ZG@]+aq0>/%g_mHmMO$<+%STh`q:dQ+^N*0&4#AMdui3WFZIs&/VF]C&2egg@\L/_<2S%.N_Mp>;LpX\J!(jGr!]>0`rVOX?YO7E2m4^F3J-McnNcKCdQ4ms?#Glis[$lYa1Wg,M.Qf$VG4g&C_$AKj-pAEpTdJedCd9IdB1M3*)A:IXuFa-3UPb0rC<mBa,o[nlni:ZeFpC;8!5n$DQWAGdSf5J:3d#6"P=<',c'm)"/]+!m)a%?>0((Y>EIAk'm1e%!]T,Vr\:#Y`<^noWHoB77EV+#(G0S"5a<T6qOm96^2>c]=.JU3$%8Zgb2I>&RHRHgIKqTAbeaVB_^&I*E=mo9`ne.u[/i_2#GF6>!sQFNu+`9@AR*pHjcH(60e/UjO3A0p/aff2s/mmYGm0(F"tj7g(9-+u9oZZA:@U=Z]XP^Li=YYos.C\]d&$?#oh@g)N&'Yh_<g";uDgGFj9$pAhhOQ1``R_mOj#:=N=p@3E8"+&hJ*0s/";GO/USAdVPK04K;T()r-"atroG95)/!`9?5Eh]Hp??WVbj3&OWTWE>V+qUm]u<4]/"-,O@>'o=IoZr$n%.9iaX8"-Kd[.d1H:Uk\p2t#*T`S_3n2/JlRK=i$`)jQ_<9:$OZKF@1uC4@#c-Ut7i[4muU-F:24r.S5s-SaE_DY$-PA4X/m_2XArM051;\CpXpMg\Ds>$%Q\$WKpZhW]tijAJATW9dEshu,c@X7na:$;US*f^QOSg$7tI<pu-UeaK*E!..4@Me2#X=%k?p'=k@iBXTWG5Q_.$5)]CkJ/#?-MIXH=Ku_&VR7V6Wog-*BUX(m10"7+6W3A`+WN@GN&qI6f1,W@6N^T&g'or@&Yunl0YInIZ`)<E.+QIh3bn9u&UkFd)1`?;uecU.)(0TZe_iI@+>.>*o]'ra2_(_Z(3#EORa,kd*N_GRoq0gg\Wal=K&,DU8\4Du:T=G\K7IPqE,\$6/&R'TQ,2Q:1W/cs]Jo<I.b4''JDRd.O)N;=>)b\($(jX#?GBjH=H\9-B0QN$ZRhZ/8/2KGED3cHmo+D\@N#^DA.3TM#X'$msrHuR@0,p![J_uN5<_A0PY5D72!e7T2UEoCrT^T?sYfpodWJc&I17gJ&ZJ7dYUn^W4+qp(R1q!rK2m*LQ35:^J][.G^#?fpN^P'DUG/F+XB3Qr4ZrEIA9e[Or>Nh#i#^qf"m<3@.o;7)lp!k_U+M;D4Fn`QG=@cbif%3t^e=glpj9T.^(WM'P[Z,%'"3kU]r;A]niB$=UXK^_'N&ZL9h/Ca;nB&I,cfgh^*9Bk2BI5ErhO+alO`NSkJB5rbdYgLKB`2/75$(f9Nl`J4"\]&01?&R0A>(3-&L%qob$"95RNH$cLk+*s.A6P>oR9kt,VFLmcbAt\U_Qhu/PO%Nj.i(=M3L$a]G=+OY"s]C*$[dYBmquP+HBDMbG)"0Q/-_thR<dpN->N1Jaa$]JJCtRO25ulku4RY7m)R[QRoU;s6e7:qNICoF6-5I&@P@Q:4EaBp)W6S#651c1fZ90F<ZV<>\&ng^[KQh;G/[hFtd&e.ik=C<F$*7(chnZS0\[M?GY%6)H#=99YC;`Tt\sCXfIt)_5A;XD*=p"H:K5j0IdYH<MQhr/p=`q93d]6h?q48%)Vo@\YB-[MIh+Me_<0\FL_[8U-c+u@nC3$pbZh%Eh1%I<;[&k[1V0($#aMF+]D$OkSdHfWG(s.I'D%9`1qs]>GqAbBcEThB3(TO&7N_Qknp)/6D&`n<O515[RqJdmXE@7PTn>klF12274uJCJ1'_d+J&GdlkRVt]RD_^/J-cei#!8Ih9:i@;a2\l>$UT^-(D*NStl3DS;8WU9]MGeBt0jp4I=2MX8UI?MGVf*A:sN^Pd4EZ_:ZW1!_NgS+d*DEg7[uTKkhH`DRRkt6rSg"i8VX"(f'>Xf?&-gTWPH[:,(I1\a5u3+Etc'1B?Z?SN"C,TA13op`EMTa.o:Br:m$WQc!c'I-9lmKH>XW`tgo5Lug3_794fP5UiJS>^:MHCZ5#^Qt)g].i:-6YPYg[,rh>UWOe`kL8kaQ++!"dTiYq3O34cndD^&C>^c,,P'X<ZmLDi0kS.[A@oHT.CN#7"iMesnp"anm4\18:f<47&q<@:_7C3"As4%)93,?d?<Qi8c4?QR6l;?HFZTWUY-Ae%X.I)ODEbB.KW:/O[Km(1kL*&ST<<N^TMOg+(1nlEu<!ZD3P`9RQF^AYm)396!,Eo/=NW1TXH_!ahh+ctX3.\kEQn"<eJY+O=Iir+4bl@Hhrd)4(J+n[4TNu6CiM"]%^WY$2p+=_0*\+6O]q5a`6BO<Eoo;iA/>+s%",Wd\L&~>endstream
 endobj
 xref
 0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000486 00000 n 
-0000000657 00000 n 
-0000000839 00000 n 
-0000001064 00000 n 
-0000001133 00000 n 
-0000001439 00000 n 
-0000001499 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000361 00000 n 
+0000000535 00000 n 
+0000000724 00000 n 
+0000000933 00000 n 
+0000008706 00000 n 
+0000008748 00000 n 
+0000008855 00000 n 
+0000008968 00000 n 
 trailer
 <<
-/ID 
-[<c471008d5575f857ee5e8be29c76d31b><c471008d5575f857ee5e8be29c76d31b>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 9 0 R
-/Root 8 0 R
 /Size 12
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <c471008d5575f857ee5e8be29c76d31b> <c471008d5575f857ee5e8be29c76d31b> ]
 >>
 startxref
-4060
+9314
 %%EOF
