@@ -1,8 +1,8 @@
 Last updated November 18, 2026.
 
-Currently: Surfing in Costa Rica
+Currently: Working at Goliath
 
 Building: Distortion pedal, [Humanoid Watts to Robotic Movement information map](https://ethanlabbe.github.io/humanoids-watts-to-work/)
 
-Reading: The Trial - Franz Kafka
+Reading: The Old Man and the Sea - Ernest Hemingway
 
