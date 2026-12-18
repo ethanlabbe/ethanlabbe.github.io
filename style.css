@@ -35,6 +35,7 @@ a, button { touch-action: manipulation; }
 .site-header { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 24px; border-bottom: 4px dashed var(--line); }
 .wordmark { font: 30px/1 var(--pixel); }
 nav { font-family: var(--pixel-text); display: flex; gap: 25px; color: var(--muted); font-size: 15px; }
+.site-header nav { font-size: 19px; }
 nav [aria-current='page'] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 7px; }
 h1, h2, p { margin-top: 0; }
 h1 { font-family: var(--pixel); font-weight: 400; letter-spacing: 0; }
@@ -94,11 +95,11 @@ figcaption { font-family: var(--pixel-text); font-size: 13px; color: var(--muted
 }
 .theme-toggle:hover { background: var(--hover); color: var(--link-hover); box-shadow: 0 -3px 0 var(--link-hover), 0 3px 0 var(--link-hover), -3px 0 0 var(--link-hover), 3px 0 0 var(--link-hover), 3px 6px 0 var(--line); }
 .theme-toggle:active { transform: translate(2px, 3px); box-shadow: 0 -3px 0 var(--link-hover), 0 3px 0 var(--link-hover), -3px 0 0 var(--link-hover), 3px 0 0 var(--link-hover); }
-@media (max-width: 600px) {
+@media (max-width: 720px) {
     .site-header { flex-wrap: wrap; }
     /* Phones: name and theme button share the first row, navigation gets its own row. */
     .header-actions { display: contents; }
-    .site-header nav { order: 1; width: 100%; justify-content: space-between; }
+    .site-header nav { order: 1; width: 100%; justify-content: space-between; gap: 10px; font-size: 17px; }
 }
 
 nav a[aria-current="page"]:hover { color: var(--link-hover); }
@@ -137,7 +138,7 @@ nav a[aria-current="page"]:hover { color: var(--link-hover); }
     box-shadow: 0 calc(-1 * var(--b)) 0 var(--edge), 0 var(--b) 0 var(--edge), calc(-1 * var(--b)) 0 0 var(--edge), var(--b) 0 0 var(--edge), var(--b) calc(2 * var(--b)) 0 var(--line);
 }
 .copy-email { --b: 2px; font-size: 17px; padding: 5px 8px; min-width: 112px; }
-a.text-link, a.text-link:hover { display: inline-block; text-decoration: none; }
+a.text-link, a.text-link:hover { display: inline-block; margin-bottom: 16px; text-decoration: none; }
 .copy-email::before { content: "> "; color: var(--muted); }
 .copy-email:hover, a.text-link:hover { --edge: var(--link-hover); color: var(--link-hover); }
 .copy-email:hover::before { color: var(--link-hover); }

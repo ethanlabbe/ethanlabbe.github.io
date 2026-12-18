@@ -1,0 +1,1 @@
+A peak tracker for 62 summits around Canmore and Spray Lakes, with a 3D map and a checklist. Climbs can be ticked off by hand or matched from GPX tracks. Built with JavaScript, MapLibre, and open elevation and OpenStreetMap data.
